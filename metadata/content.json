@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "preface",
+      "path": "preface.md",
+      "type": "preface",
+      "title": "Preface",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-001",
+      "path": "chapters/01a.md",
+      "type": "chapter",
+      "title": "Chapter 1: The Last Day",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-001"
+    },
+    {
+      "id": "chapter-001-b",
+      "path": "chapters/01b.md",
+      "type": "chapter",
+      "title": "Chapter 1: The Last Day — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-001"
+    },
+    {
+      "id": "chapter-001-c",
+      "path": "chapters/01c.md",
+      "type": "chapter",
+      "title": "Chapter 1: The Last Day — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-001"
+    },
+    {
+      "id": "chapter-002",
+      "path": "chapters/02a.md",
+      "type": "chapter",
+      "title": "Chapter 2: Music of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-002"
+    },
+    {
+      "id": "chapter-002-b",
+      "path": "chapters/02b.md",
+      "type": "chapter",
+      "title": "Chapter 2: Music of the Soul — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-002"
+    },
+    {
+      "id": "chapter-002-c",
+      "path": "chapters/02c.md",
+      "type": "chapter",
+      "title": "Chapter 2: Music of the Soul — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-002"
+    },
+    {
+      "id": "chapter-003",
+      "path": "chapters/03a.md",
+      "type": "chapter",
+      "title": "Chapter 3: Why Suicide is Forbidden",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-003"
+    },
+    {
+      "id": "chapter-003-b",
+      "path": "chapters/03b.md",
+      "type": "chapter",
+      "title": "Chapter 3: Why Suicide is Forbidden — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-003"
+    },
+    {
+      "id": "chapter-003-c",
+      "path": "chapters/03c.md",
+      "type": "chapter",
+      "title": "Chapter 3: Why Suicide is Forbidden — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-003"
+    },
+    {
+      "id": "chapter-004",
+      "path": "chapters/04a.md",
+      "type": "chapter",
+      "title": "Chapter 4: Why Death is a Friend to the Philosopher",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-004"
+    },
+    {
+      "id": "chapter-004-b",
+      "path": "chapters/04b.md",
+      "type": "chapter",
+      "title": "Chapter 4: Why Death is a Friend to the Philosopher — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-004"
+    },
+    {
+      "id": "chapter-004-c",
+      "path": "chapters/04c.md",
+      "type": "chapter",
+      "title": "Chapter 4: Why Death is a Friend to the Philosopher — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-004"
+    },
+    {
+      "id": "chapter-005",
+      "path": "chapters/05a.md",
+      "type": "chapter",
+      "title": "Chapter 5: True Virtue as Purification",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-005"
+    },
+    {
+      "id": "chapter-005-b",
+      "path": "chapters/05b.md",
+      "type": "chapter",
+      "title": "Chapter 5: True Virtue as Purification — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-005"
+    },
+    {
+      "id": "chapter-005-c",
+      "path": "chapters/05c.md",
+      "type": "chapter",
+      "title": "Chapter 5: True Virtue as Purification — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-005"
+    },
+    {
+      "id": "chapter-006",
+      "path": "chapters/06a.md",
+      "type": "chapter",
+      "title": "Chapter 6: The Cycle of Opposites",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-006"
+    },
+    {
+      "id": "chapter-006-b",
+      "path": "chapters/06b.md",
+      "type": "chapter",
+      "title": "Chapter 6: The Cycle of Opposites — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-006"
+    },
+    {
+      "id": "chapter-006-c",
+      "path": "chapters/06c.md",
+      "type": "chapter",
+      "title": "Chapter 6: The Cycle of Opposites — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-006"
+    },
+    {
+      "id": "chapter-007",
+      "path": "chapters/07a.md",
+      "type": "chapter",
+      "title": "Chapter 7: Recollection of Truth",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-007"
+    },
+    {
+      "id": "chapter-007-b",
+      "path": "chapters/07b.md",
+      "type": "chapter",
+      "title": "Chapter 7: Recollection of Truth — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-007"
+    },
+    {
+      "id": "chapter-007-c",
+      "path": "chapters/07c.md",
+      "type": "chapter",
+      "title": "Chapter 7: Recollection of Truth — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-007"
+    },
+    {
+      "id": "chapter-008",
+      "path": "chapters/08a.md",
+      "type": "chapter",
+      "title": "Chapter 8: The Soul’s Kinship with the Divine",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-008"
+    },
+    {
+      "id": "chapter-008-b",
+      "path": "chapters/08b.md",
+      "type": "chapter",
+      "title": "Chapter 8: The Soul’s Kinship with the Divine — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-008"
+    },
+    {
+      "id": "chapter-008-c",
+      "path": "chapters/08c.md",
+      "type": "chapter",
+      "title": "Chapter 8: The Soul’s Kinship with the Divine — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-008"
+    },
+    {
+      "id": "chapter-009",
+      "path": "chapters/09a.md",
+      "type": "chapter",
+      "title": "Chapter 9: The Soul in Chains",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-009"
+    },
+    {
+      "id": "chapter-009-b",
+      "path": "chapters/09b.md",
+      "type": "chapter",
+      "title": "Chapter 9: The Soul in Chains — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-009"
+    },
+    {
+      "id": "chapter-009-c",
+      "path": "chapters/09c.md",
+      "type": "chapter",
+      "title": "Chapter 9: The Soul in Chains — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-009"
+    },
+    {
+      "id": "chapter-010",
+      "path": "chapters/10a.md",
+      "type": "chapter",
+      "title": "Chapter 10: Facing Objections with Gentleness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-010"
+    },
+    {
+      "id": "chapter-010-b",
+      "path": "chapters/10b.md",
+      "type": "chapter",
+      "title": "Chapter 10: Facing Objections with Gentleness — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-010"
+    },
+    {
+      "id": "chapter-010-c",
+      "path": "chapters/10c.md",
+      "type": "chapter",
+      "title": "Chapter 10: Facing Objections with Gentleness — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-010"
+    },
+    {
+      "id": "chapter-011",
+      "path": "chapters/11a.md",
+      "type": "chapter",
+      "title": "Chapter 11: The Form of Life",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-011"
+    },
+    {
+      "id": "chapter-011-b",
+      "path": "chapters/11b.md",
+      "type": "chapter",
+      "title": "Chapter 11: The Form of Life — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-011"
+    },
+    {
+      "id": "chapter-011-c",
+      "path": "chapters/11c.md",
+      "type": "chapter",
+      "title": "Chapter 11: The Form of Life — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-011"
+    },
+    {
+      "id": "chapter-012",
+      "path": "chapters/12a.md",
+      "type": "chapter",
+      "title": "Chapter 12: How We Ought to Live",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-012"
+    },
+    {
+      "id": "chapter-012-b",
+      "path": "chapters/12b.md",
+      "type": "chapter",
+      "title": "Chapter 12: How We Ought to Live — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-012"
+    },
+    {
+      "id": "chapter-012-c",
+      "path": "chapters/12c.md",
+      "type": "chapter",
+      "title": "Chapter 12: How We Ought to Live — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-012"
+    },
+    {
+      "id": "chapter-013",
+      "path": "chapters/13a.md",
+      "type": "chapter",
+      "title": "Chapter 13: The Earth and Its Rivers",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-013"
+    },
+    {
+      "id": "chapter-013-b",
+      "path": "chapters/13b.md",
+      "type": "chapter",
+      "title": "Chapter 13: The Earth and Its Rivers — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-013"
+    },
+    {
+      "id": "chapter-013-c",
+      "path": "chapters/13c.md",
+      "type": "chapter",
+      "title": "Chapter 13: The Earth and Its Rivers — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-013"
+    },
+    {
+      "id": "chapter-014",
+      "path": "chapters/14a.md",
+      "type": "chapter",
+      "title": "Chapter 14: Judgment of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-014"
+    },
+    {
+      "id": "chapter-014-b",
+      "path": "chapters/14b.md",
+      "type": "chapter",
+      "title": "Chapter 14: Judgment of the Soul — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-014"
+    },
+    {
+      "id": "chapter-014-c",
+      "path": "chapters/14c.md",
+      "type": "chapter",
+      "title": "Chapter 14: Judgment of the Soul — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-014"
+    },
+    {
+      "id": "chapter-015",
+      "path": "chapters/15a.md",
+      "type": "chapter",
+      "title": "Chapter 15: The Last Words of Socrates",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "readingGroup": "chapter-015"
+    },
+    {
+      "id": "chapter-015-b",
+      "path": "chapters/15b.md",
+      "type": "chapter",
+      "title": "Chapter 15: The Last Words of Socrates — Reflection",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-015"
+    },
+    {
+      "id": "chapter-015-c",
+      "path": "chapters/15c.md",
+      "type": "chapter",
+      "title": "Chapter 15: The Last Words of Socrates — Questions and blessing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false,
+      "readingGroup": "chapter-015"
+    },
+    {
+      "id": "epilogue",
+      "path": "epilogue.md",
+      "type": "epilogue",
+      "title": "Epilogue — A Benediction for the Living",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    }
+  ],
+  "excluded": [
+    {
+      "path": "blank.md",
+      "reason": "Empty legacy layout placeholder; contributes no manuscript text."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Back-cover copy is not included by the existing compiler."
+    },
+    {
+      "path": "README.md",
+      "reason": "Repository description, not manuscript content."
+    }
+  ]
+}

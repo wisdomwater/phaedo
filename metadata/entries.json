@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "An introduction to Plato's dialogue and this contemplative retelling explains the rhythm of narrative, reflection, questions, and blessing. Readers are invited to engage slowly with wisdom, mortality, and self-examination.",
+      "keywords": [
+        "Plato",
+        "contemplative retelling",
+        "reading practice"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-001": {
+      "contentId": "chapter-001",
+      "summary": "Phaedo recalls Socrates' final day, from release from his chains to the quiet preparation of poetry. Reflection and questions invite attention to unfinished duties and the interwoven experience of joy and sorrow.",
+      "keywords": [
+        "Socrates",
+        "final day",
+        "unfinished duties"
+      ],
+      "themes": [
+        "attention",
+        "ordinary-life",
+        "rest"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-002": {
+      "contentId": "chapter-002",
+      "summary": "Socrates honors a recurring dream by setting Aesop's fables to verse. The chapter explores creative attention and the small responsibilities that can bring a sense of completeness to life.",
+      "keywords": [
+        "Aesop",
+        "music",
+        "dreams",
+        "creative attention"
+      ],
+      "themes": [
+        "attention",
+        "perseverance",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-003": {
+      "contentId": "chapter-003",
+      "summary": "The retelling presents Socrates' argument against taking one's own life, describing life as held in trust under divine care. Reflection and questions consider stewardship, gratitude, and receiving life with open hands.",
+      "keywords": [
+        "Socrates",
+        "stewardship of life",
+        "divine care"
+      ],
+      "themes": [
+        "trust",
+        "gratitude",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-004": {
+      "contentId": "chapter-004",
+      "summary": "Socrates describes philosophy as preparation for the separation of soul and body. The reflection considers loosening distraction and craving while listening for wisdom beneath everyday demands.",
+      "keywords": [
+        "philosophy",
+        "mortality",
+        "distraction",
+        "detachment"
+      ],
+      "themes": [
+        "attention",
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-005": {
+      "contentId": "chapter-005",
+      "summary": "The dialogue distinguishes virtue pursued for reward or fear from virtue as purification. Questions invite examination of motives and the freedom of practicing goodness without bargaining for approval.",
+      "keywords": [
+        "virtue",
+        "purification",
+        "motives",
+        "wisdom"
+      ],
+      "themes": [
+        "humility",
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-006": {
+      "contentId": "chapter-006",
+      "summary": "Socrates argues from the cycle of opposites that life and death belong to a continuing rhythm. The reflection turns toward loss, renewal, and the possibility of meeting change with trust.",
+      "keywords": [
+        "opposites",
+        "renewal",
+        "life and death"
+      ],
+      "themes": [
+        "trust",
+        "hope",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-007": {
+      "contentId": "chapter-007",
+      "summary": "Recollection becomes an argument for the soul's existence before birth, illustrated through recognition and the idea of equality. Questions explore moments when learning feels like awakening to something already known.",
+      "keywords": [
+        "recollection",
+        "equality",
+        "learning",
+        "soul"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-008": {
+      "contentId": "chapter-008",
+      "summary": "Socrates contrasts composite, changeable bodies with the soul's affinity for the invisible and enduring. The reflection invites contemplation of beauty, conscience, and kinship with the divine.",
+      "keywords": [
+        "soul",
+        "divine affinity",
+        "beauty",
+        "immortality"
+      ],
+      "themes": [
+        "hope",
+        "attention",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-009": {
+      "contentId": "chapter-009",
+      "summary": "Images of restless souls and rebirth illustrate the dialogue's account of attachment. Reflection and questions explore how cravings shape character and how practices of detachment can loosen their hold.",
+      "keywords": [
+        "attachment",
+        "rebirth",
+        "craving",
+        "detachment"
+      ],
+      "themes": [
+        "freedom",
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-010": {
+      "contentId": "chapter-010",
+      "summary": "Simmias and Cebes challenge the soul's immortality with the images of a harmony and a worn cloak. Socrates welcomes their objections, offering a model of patient inquiry and gentle companionship in doubt.",
+      "keywords": [
+        "Simmias",
+        "Cebes",
+        "philosophical objections",
+        "honest inquiry"
+      ],
+      "themes": [
+        "uncertainty",
+        "humility",
+        "community"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-011": {
+      "contentId": "chapter-011",
+      "summary": "Socrates responds to the harmony objection and argues that the soul, as a bearer of life, cannot admit death. The reflection considers the image of enduring life while acknowledging that readers may question the reasoning.",
+      "keywords": [
+        "harmony objection",
+        "form of life",
+        "immortality",
+        "reasoning"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-012": {
+      "contentId": "chapter-012",
+      "summary": "The conversation turns from arguments about immortality to the character formed by everyday choices. Images of judgment and purification invite reflection on responsibility, forgiveness, and the life one is becoming.",
+      "keywords": [
+        "moral responsibility",
+        "character",
+        "judgment",
+        "forgiveness"
+      ],
+      "themes": [
+        "mercy",
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-013": {
+      "contentId": "chapter-013",
+      "summary": "Socrates pictures a radiant upper earth and the rivers of the underworld. The reflection reads these images as a mirror of the soul's direction, inviting attention to beauty, cleansing, and the consequences of choices.",
+      "keywords": [
+        "true earth",
+        "underworld rivers",
+        "myth",
+        "beauty"
+      ],
+      "themes": [
+        "attention",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-014": {
+      "contentId": "chapter-014",
+      "summary": "The retelling describes different destinies in Socrates' account of judgment, including punishment, purification, forgiveness, and the ascent of the wise. Questions turn toward remorse, mercy, and the character carried through life.",
+      "keywords": [
+        "judgment",
+        "purification",
+        "forgiveness",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "chapter-015": {
+      "contentId": "chapter-015",
+      "summary": "The narrative follows Socrates' execution and his final request to Crito concerning Asclepius. Reflection holds open the meaning of that request and invites attention to courage, grief, and unfinished responsibilities.",
+      "keywords": [
+        "Crito",
+        "Asclepius",
+        "Socrates final words",
+        "grief"
+      ],
+      "themes": [
+        "attention",
+        "community",
+        "uncertainty",
+        "rest"
+      ],
+      "readingMinutes": 3
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "A closing benediction carries the dialogue back into daily life through attention, kindness, forgiveness, and courage. It invites readers to reflect on mortality as a prompt to live with care.",
+      "keywords": [
+        "benediction",
+        "daily life",
+        "mortality",
+        "kindness"
+      ],
+      "themes": [
+        "love",
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    }
+  }
+}

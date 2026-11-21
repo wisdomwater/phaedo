@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "phaedo",
+  "workType": "adaptation",
+  "title": "Phaedo",
+  "subtitle": "A Reflection on Life and Death",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Plato"
+  ],
+  "sourceWorks": [
+    {
+      "title": "Phaedo",
+      "authors": [
+        "Plato"
+      ],
+      "edition": "Maintainer-supplied archive: John Burnet, editor, Oxford Clarendon Press, 1911; Greek text with English introduction and notes",
+      "provenance": "The maintainer supplied https://archive.org/details/PHAEDO. The Internet Archive item describes Plato's Phaedo, edited with introduction and notes by John Burnet, Oxford Clarendon Press, 1911, with Greek text and English introduction and notes, digitized by Ohio State University Libraries. The previous repository README separately identified Benjamin Jowett's translation at https://www.gutenberg.org/ebooks/1658 as an inspiration. These are distinct editions; the supplied archive is not attributed to Jowett, and the precise English textual basis of the adaptation remains unconfirmed. Plato is the original author, Socrates the central speaker, and Michael Collins the contemporary devotional adapter. This is a creative retelling rather than a new translation or critical edition. No source passage concordance is inferred, and source availability does not establish this adaptation's full-text web eligibility."
+    }
+  ],
+  "summary": "A contemplative retelling of Plato's Phaedo, following Socrates' final conversation through questions of the soul, wisdom, mortality, and how to live well. Fifteen chapters pair accessible narrative with reflection, questions, and a closing blessing.",
+  "description": "Michael Collins retells Plato's account of Socrates' final day in warm, contemporary prose. Fifteen chapters explore the pursuit of wisdom, virtue, recollection, the soul's relationship to the divine, philosophical objections, moral responsibility, and the dialogue's images of judgment and the afterlife. Each chapter brings together a retelling, a reflection, questions for contemplation, and a blessing. A preface and closing benediction frame this devotional interpretation, which invites reflection on living attentively and facing mortality rather than presenting a scholarly translation or settled proof of the soul's immortality.",
+  "keywords": [
+    "Plato",
+    "Phaedo",
+    "Socrates",
+    "Greek philosophy",
+    "immortality of the soul",
+    "contemplation",
+    "living and dying well"
+  ],
+  "themes": [
+    "spiritual-growth",
+    "attention",
+    "freedom",
+    "hope",
+    "uncertainty",
+    "humility",
+    "trust"
+  ],
+  "traditions": [
+    "Ancient Greek philosophy",
+    "Platonism"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/phaedo",
+    "amazon": "https://www.amazon.com/dp/B0G4R2CJJ5"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}
